@@ -1,0 +1,96 @@
+.inicio body {
+    font-family: Arial, sans-serif;
+    background-color: #faf7f2;
+}
+header {
+    background-color: #3e2723;
+    padding: 10px 0;
+}
+header a.nav-link {
+    color: #f5f5f5 !important;
+    font-weight: 500;
+}
+.inicio .banner {
+    height: 350px;
+    background-image: url('../imagens/cafe.avif');
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+.inicio .intro-box {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+footer {
+    background-color: #3e2723;
+    color: #fff;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+.inicio h1{
+    color: #3e2723;
+    text-align: center;
+    padding: 60px 0 20px 0;
+    font-weight: bolder;
+
+}
+.inicio .intro-box  {
+    font-style: justify;
+    padding: 16% 30px;
+}
+
+
+h4 {
+    color: #3e2723;
+    font-weight: bolder;
+    margin-bottom: 20px;
+}
+
+.ubuntu-regular {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.card-img-top {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.3s ease-in-out;
+}
+.card-img-top:hover {
+    transform: scale(1.1);
+}
+
+
+
+
+
+
+
+
+#carouselProdutos h5 {
+    margin-top: 15px;
+    font-weight: 600;
+}
+#carouselProdutos img {
+    width: 300px !important;   
+    height: 250px !important;  
+    object-fit: cover;         
+    border-radius: 10px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1);     
+}
+#carouselProdutos {
+    background: #f5e7d0;
+    border-radius: 15px;
+    padding: 30px 0;
+    max-width: 600px;
+    margin: 0 auto;
+}
